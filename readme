@@ -1,0 +1,3 @@
+npm install express mongoose bcryptjs dotenv
+
+npm install -save-dev nodemon
